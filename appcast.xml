@@ -7,6 +7,18 @@
         <language>en</language>
         <!-- NEW RELEASES INSERTED BELOW -->
         <item>
+            <title>Version 1.2.1</title>
+            <pubDate>Wed, 16 Dec 2026 19:28:47 +0000</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KinspireApps/pacebreak-releases/releases/download/v1.2.1/PaceBreak.dmg"
+                sparkle:edSignature="K8/XcSTfdwaWShr5KeWlTJZFzRS7hAbvrnNF2das+v1anyJYoTT58vBucb/qPlKoQDP7IMLVsiQrOeDsOdYNAA=="
+                length="2161251"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.2.0</title>
             <pubDate>Wed, 16 Dec 2026 19:12:39 +0000</pubDate>
             <sparkle:version>7</sparkle:version>
