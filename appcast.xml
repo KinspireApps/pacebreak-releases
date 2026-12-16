@@ -12,6 +12,14 @@
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li><b>New: a keyboard shortcut to pause.</b> Set your own shortcut in Preferences, under Reminders, to pause or resume your break countdown from any app. No shortcut is set until you choose one.</li>
+                    <li><b>See why PaceBreak is paused.</b> During a call or a video, the menu bar now shows a microphone or camera icon next to the time.</li>
+                    <li><b>Update notice in the menu bar.</b> When a new version of PaceBreak is available, the menu bar icon now shows a small badge so you don't miss it.</li>
+                    <li><b>Steadier menu bar.</b> The icon keeps the same width when it changes, so the icons next to it no longer shift.</li>
+                </ul>
+            ]]></description>
             <enclosure
                 url="https://github.com/KinspireApps/pacebreak-releases/releases/download/v1.2.0/PaceBreak.dmg"
                 sparkle:edSignature="sqgfFoDnfsLUDm06LC0mqjb8EhIr2c/yAAQNP9OiWLe916eXrPbjL6FonMClyvcV8ye720Vl2mG52Ye+DXZrCQ=="
