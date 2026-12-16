@@ -130,10 +130,15 @@ awk -v itemfile="$ITEM_FILE" -v marker="$MARKER" '
 echo "✓ appcast.xml updated for $TAG (length=$LENGTH)"
 
 # --- Publish GitHub Release ----------------------------------------------
-gh release create "$TAG" "$DMG" \
+# The appcast URL expects the asset to be named PaceBreak.dmg, whatever the
+# local file is called (release-dmg.sh writes PaceBreak-<version>.dmg).
+UPLOAD_DIR="$(mktemp -d)"
+cp "$DMG" "$UPLOAD_DIR/PaceBreak.dmg"
+gh release create "$TAG" "$UPLOAD_DIR/PaceBreak.dmg" \
   --repo "$GH_REPO" \
   --title "PaceBreak $VERSION" \
   --notes "PaceBreak $VERSION"
+rm -rf "$UPLOAD_DIR"
 echo "✓ GitHub release $TAG published with DMG asset"
 
 # --- Commit appcast -------------------------------------------------------
