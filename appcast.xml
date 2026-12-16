@@ -7,6 +7,26 @@
         <language>en</language>
         <!-- NEW RELEASES INSERTED BELOW -->
         <item>
+            <title>Version 1.1.1</title>
+            <pubDate>Wed, 16 Dec 2026 14:05:32 +0000</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li><b>More reliable meeting detection.</b> PaceBreak now recognizes calls in Microsoft Teams and similar apps, and pauses your break countdown during the call as it should.</li>
+                    <li><b>Works with microphones you plug in later.</b> If you connect a USB microphone or headset, or your Mac wakes from sleep, while PaceBreak is running, your meetings are still detected.</li>
+                    <li><b>Clearer status outside work hours.</b> Outside your schedule, the menu bar now shows "Off hours" instead of a countdown that isn't moving.</li>
+                    <li><b>Clearer meeting label.</b> When a call or video is keeping your screen on, the meeting badge now reads "Video or call".</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/KinspireApps/pacebreak-releases/releases/download/v1.1.1/PaceBreak.dmg"
+                sparkle:edSignature="njb4BD7afqDMfTTHLFWYA8uHI0XiOdv1V9B2B9fpMPry4Dr7LqYVTfUvVoTQ0PnRXD+9Xl4cpAq2o9LKZXxWAA=="
+                length="2130611"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.1.0</title>
             <pubDate>Thu, 25 Jun 2026 13:27:36 +0000</pubDate>
             <sparkle:version>5</sparkle:version>
@@ -16,30 +36,6 @@
                 url="https://github.com/KinspireApps/pacebreak-releases/releases/download/v1.1.0/PaceBreak.dmg"
                 sparkle:edSignature="LGImeD/l8ovvuZ1bn14gdtkcFGStt7blLMOiUVaOcXSOaZGh5LOaeIzdA0S69+OJ2v8ZyXhCODJ3+P5B0DmnDA=="
                 length="2120381"
-                type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>Version 1.1.0</title>
-            <pubDate>Thu, 25 Jun 2026 13:26:32 +0000</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure
-                url="https://github.com/KinspireApps/pacebreak-releases/releases/download/v1.1.0/PaceBreak.dmg"
-                sparkle:edSignature="LGImeD/l8ovvuZ1bn14gdtkcFGStt7blLMOiUVaOcXSOaZGh5LOaeIzdA0S69+OJ2v8ZyXhCODJ3+P5B0DmnDA=="
-                length="2120381"
-                type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>Version 1.1.0</title>
-            <pubDate>Thu, 25 Jun 2026 13:06:49 +0000</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure
-                url="https://github.com/KinspireApps/pacebreak-releases/releases/download/v1.1.0/PaceBreak.dmg"
-                sparkle:edSignature="Y7pEST56SVXsB3Rn/KW3FxrEtMD4aSw+8iz92eLUXOzhVrrXsIoJdtD1YSSVAXdWHWR7zLB9NA27YHYwmOWhDg=="
-                length="2119836"
                 type="application/octet-stream"/>
         </item>
         <item>
